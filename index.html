@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Portfolio</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+    body {
+        margin: 0;
+        font-family: 'Poppins', sans-serif;
+        background: #0f0f0f;
+        color: #fff;
+    }
+
+    header {
+        padding: 50px 20px;
+        text-align: center;
+    }
+
+    header h1 {
+        font-size: 2.8rem;
+        margin-bottom: 10px;
+        letter-spacing: 1px;
+    }
+
+    header p {
+        font-size: 1.1rem;
+        opacity: 0.7;
+        max-width: 700px;
+        margin: 10px auto;
+    }
+
+    .video-row {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 20px;
+        justify-content: center;
+        margin: 40px 0;
+    }
+
+    .video-container {
+        flex: 1 1 450px;
+        max-width: 600px;
+        background: #111;
+        border-radius: 10px;
+        overflow: hidden;
+        box-shadow: 0 0 25px rgba(0,0,0,0.5);
+    }
+
+    .video-container iframe {
+        width: 100%;
+        height: 330px;
+        border: none;
+    }
+
+    h2.section-title {
+        text-align: center;
+        margin-top: 40px;
+        font-size: 2rem;
+        font-weight: 600;
+    }
+
+    /* Accordion */
+    .accordion {
+        width: 90%;
+        max-width: 900px;
+        margin: 30px auto;
+    }
+
+    .accordion-item {
+        background: #131313;
+        margin: 10px 0;
+        border-radius: 8px;
+        overflow: hidden;
+        box-shadow: 0 0 20px rgba(0,0,0,0.4);
+    }
+
+    .accordion-title {
+        padding: 20px;
+        font-size: 1.3rem;
+        font-weight: 600;
+        cursor: pointer;
+        position: relative;
+    }
+
+    .accordion-title:hover {
+        background: #1c1c1c;
+    }
+
+    .accordion-content {
+        max-height: 0;
+        overflow: hidden;
+        padding: 0 20px;
+        line-height: 1.6;
+        opacity: 0;
+        transition: max-height 0.4s ease, opacity 0.3s ease;
+    }
+
+    .accordion-item.active .accordion-content {
+        padding: 20px;
+        max-height: 500px;
+        opacity: 1;
+    }
+
+    footer {
+        text-align: center;
+        padding: 40px;
+        opacity: 0.6;
+        margin-top: 30px;
+    }
+</style>
+
+<script>
+window.onload = () => {
+    const items = document.querySelectorAll('.accordion-title');
+    items.forEach(item => {
+        item.addEventListener('click', () => {
+            const parent = item.parentElement;
+            parent.classList.toggle('active');
+        });
+    });
+};
+</script>
+
+</head>
+<body>
+
+<header>
+    <h1>My Work</h1>
+    <p>I'm a 16 years old photographer with 2+ years experience in automotive<br>
+photography and videography. 250+ videoclips!<br>Open for any shoots anytime !  </p>
+</header>
+
+<div class="video-row">
+    <div class="video-container">
+        <iframe src="https://www.youtube.com/embed/VIDEO_ID_1" allowfullscreen></iframe>
+    </div>
+    <div class="video-container">
+        <iframe src="https://www.youtube.com/embed/VIDEO_ID_2" allowfullscreen></iframe>
+    </div>
+</div>
+
+<h2 class="section-title">Explore</h2>
+
+<div class="accordion">
+
+    <!-- Some of My Work -->
+    <div class="accordion-item">
+        <div class="accordion-title">My Work</div>
+        <div class="accordion-content">
+            <h3>Photo</h3>
+            <p>  <video controls style="width:100%; border-radius:10px;">
+   		 <source src="Goat Rally Video 1.mp4" type="video/mp4">
+		 </video>
+<br>
+                 <video controls style="width:100%; border-radius:10px;">
+   		 <source src="Srt Video.mp4" type="video/mp4">
+		 </video>
+</p>
+        </div>
+    </div>
+
+    <!-- Setup -->
+    <div class="accordion-item">
+        <div class="accordion-title">My Setup</div>
+        <div class="accordion-content">
+            <p>[I shoot everything on my Sony a6500 with my<br>28-70mm objective!]</p>
+        </div>
+    </div>
+
+    <!-- Composition -->
+    <div class="accordion-item">
+        <div class="accordion-title">Composition & Pricing</div>
+        <div class="accordion-content">
+            <p>
+                []
+            </p>
+
+            <h3>What services I can give you:</h3>
+            <ul>
+                <li>Simple 30 photos — <strong>200 lei</strong></li>
+                <li>Roller photos — <strong>100 lei</strong></li>
+                <li>ALL Video clips — <strong>25 lei</strong></li>
+                <li>20 sec reel video — <strong>100 lei</strong></li>
+                <li>1 min horizontal cinematic video — <strong>200 lei</strong></li>
+                <li>5 min horizontal YouTube video — <strong>500 lei</strong></li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- About Me -->
+    <div class="accordion-item">
+        <div class="accordion-title">About Me</div>
+        <div class="accordion-content">
+            <p>[I’m a 16-year-old creator with two years of filming experience—started out<br>with just my iPhone 15 Pro and a DJI stabilizer,<br>and never really put the camera down since.<br>Today my goal is to turn this passion into<br>a full-time journey, capturing cars like yours in a way<br>that makes them look as good on video as they do in real life.<br>I take my work seriously, but I like to keep<br>the vibe easy, creative, and always moving forward.]</p>
+        </div>
+    </div>
+
+</div>
+
+<footer>
+    © 2025 — Vex media 
+</footer>
+
+</body>
+</html>
